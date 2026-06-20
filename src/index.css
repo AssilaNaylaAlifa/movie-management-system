@@ -1,0 +1,59 @@
+/* Reset CSS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Root */
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Body */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f5f5;
+}
+
+/* Link */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Button */
+
+button {
+  font-family: inherit;
+}
+
+/* Input */
+
+input {
+  font-family: inherit;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8b5cf6;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f3e8ff;
+}

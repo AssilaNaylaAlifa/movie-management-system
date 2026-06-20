@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+.login-container {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* BACKGROUND: Menggunakan warna Mint Sage premium dari dashboard kamu */
+    background-color: #e2ebd5; 
+}
+
+.login-card {
+    width: 420px;
+    background: #ffffff;
+    padding: 44px 40px;
+    border-radius: 20px;
+    /* SHADOW: Dibuat lebih halus & bersih */
+    box-shadow: 0 12px 36px rgba(15, 41, 35, 0.08);
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.movie-icon {
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 16px auto;
+    /* BACKGROUND ICON: Menggunakan warna utama Navbar Cinevora */
+    background: #0f2923;
+    border-radius: 16px; /* Kotak rounded modern, tidak lagi lingkaran kaku */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    box-shadow: 0 6px 16px rgba(15, 41, 35, 0.15);
+}
+
+.login-header h1 {
+    color: #0f2923; /* Warna hijau gelap */
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.login-header p {
+    color: #556b65;
+    font-size: 14px;
+    margin-top: 4px;
+    font-weight: 500;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #1a352f;
+    font-size: 14px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 13px 16px;
+    border: 1.5px solid #c2d1b2; /* Outline diselaraskan dengan tone hijau sage */
+    background-color: #fcfdfe;
+    border-radius: 10px;
+    font-size: 15px;
+    color: #0f2923;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+/* INPUT BORDER SAAT DI-KLIK */
+.input-group input:focus {
+    border-color: #16a34a; /* Warna hijau sukses terang saat fokus */
+    box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.15);
+    background-color: #ffffff;
+}
+
+/* TOMBOL LOGIN CINEVORA */
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #0f2923; /* Tombol hijau gelap matching dengan navbar */
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 12px rgba(15, 41, 35, 0.2);
+    margin-top: 8px;
+}
+
+.login-btn:hover {
+    background: #1a352f;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(15, 41, 35, 0.25);
+}
+
+.login-btn:active {
+    transform: translateY(0);
+}
+
+.login-btn:disabled {
+    background: #4a5d58;
+    opacity: 0.8;
+    cursor: not-allowed;
+}
+
+/* VALIDASI ERROR */
+.error {
+    color: #ef4444;
+    font-size: 12px;
+    margin-top: 6px;
+    font-weight: 500;
+    display: block;
+}
+
+.login-error {
+    background: #fee2e2;
+    color: #ef4444;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    border-left: 4px solid #ef4444;
+}
+
+/* SPINNER LOADING ANIMATION */
+.spinner-loader {
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top-color: #ffffff;
+    animation: spin 0.8s infinite linear;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}

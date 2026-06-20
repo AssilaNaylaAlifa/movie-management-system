@@ -1,0 +1,120 @@
+.film-app {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #e2ebd5; /* Warna mint sage yang sama dengan dashboard */
+    color: #0f2923;
+    font-family: 'Inter', sans-serif;
+}
+
+.film-main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 24px;
+}
+
+/* --- HEADER ZONE --- */
+.film-header-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 24px 32px;
+    border-radius: 16px;
+    margin-bottom: 32px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+}
+
+.header-text h2 {
+    font-size: 26px;
+    font-weight: 800;
+    color: #0f2923;
+    margin-bottom: 4px;
+}
+
+.header-text p {
+    color: #4a5d58;
+    font-size: 14px;
+}
+
+/* --- GRID LAYOUT FILM --- */
+.film-grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 28px;
+}
+
+.film-display-card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.film-display-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* POSTER BOX (Tinggi Panjang 320px agar poster kelihatan penuh) */
+.film-poster-box {
+    position: relative;
+    width: 100%;
+    height: 320px; 
+    overflow: hidden;
+    background-color: #1a352f;
+}
+
+.film-poster-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.film-rating-tag {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: rgba(15, 41, 35, 0.85);
+    backdrop-filter: blur(4px);
+    color: #fef3c7;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* DETAILS AREA */
+.film-details-box {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.film-badge-genre {
+    align-self: flex-start;
+    background-color: #f4f8f0;
+    color: #16a34a;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.film-details-box h3 {
+    font-size: 18px;
+    font-weight: 800;
+    color: #0f2923;
+    margin-bottom: 6px;
+}
+
+.film-release-year {
+    font-size: 13px;
+    color: #4a5d58;
+}
